@@ -1,0 +1,38 @@
+.caixa{
+
+ margin-left: 10%
+
+}
+
+
+
+a{
+
+ padding: 20px;
+
+ margin:20px;
+
+ background-color: blue;
+
+ color: white;
+
+ border-width: 2px;
+
+ border-style: solid;
+
+ border-color: red;
+
+ border-radius: 10%;
+
+}
+
+
+
+div{
+
+ display: inline-block;
+
+ margin-top: 40px;
+
+}
+
