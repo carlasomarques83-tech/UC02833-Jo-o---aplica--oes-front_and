@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carla Sofia Reis</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#cfa8dc;
+      font-family:'Montserrat', sans-serif;
+      color:#4b3a4a;
+      overflow-x:hidden;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .hero-container{
+      width:100%;
+      max-width:1200px;
+      min-height:700px;
+      position:relative;
+      border-radius:30px;
+      overflow:hidden;
+      background:url('carla-sofia.jpg') center center/cover no-repeat;
+      box-shadow:0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(102, 65, 108, 0.30);
+      backdrop-filter:blur(1px);
+    }
+
+    .content{
+      position:relative;
+      z-index:2;
+      width:100%;
+      height:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:80px;
+    }
+
+    .left-menu,
+    .right-menu{
+      display:flex;
+      flex-direction:column;
+      gap:30px;
+    }
+
+    .menu-btn{
+      width:280px;
+      padding:18px 25px;
+      border:none;
+      border-radius:50px;
+      background:#ff7a1a;
+      color:white;
+      text-transform:uppercase;
+      letter-spacing:4px;
+      font-size:0.9rem;
+      font-weight:400;
+      cursor:pointer;
+      transition:0.4s ease;
+      backdrop-filter:blur(10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .menu-btn:hover{
+      transform:translateY(-5px);
+      background:#e4660c;
+      box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .center-content{
+      text-align:center;
+      max-width:400px;
+      margin-top:-250px;
+    }
+
+    h1{
+      font-family:'Cormorant Garamond', serif;
+      font-size:5rem;
+      line-height:0.9;
+      color:#f0c8ff;
+      font-weight:600;
+      text-shadow:2px 2px 15px rgba(0,0,0,0.2);
+      margin-bottom:20px;
+    }
+
+    .subtitle{
+      color:#f6e6ff;
+      font-size:1rem;
+      letter-spacing:2px;
+      line-height:1.8;
+      font-weight:300;
+    }
+
+    .floating-shape{
+      position:absolute;
+      border-radius:50%;
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(5px);
+      animation:float 6s ease-in-out infinite;
+    }
+
+    .shape1{
+      width:180px;
+      height:180px;
+      top:-40px;
+      left:-40px;
+    }
+
+    .shape2{
+      width:120px;
+      height:120px;
+      bottom:50px;
+      right:80px;
+      animation-delay:2s;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-15px);
+      }
+      100%{
+        transform:translateY(0px);
+      }
+    }
+
+    .about{
+      max-width:1100px;
+      margin:120px auto;
+      padding:0 40px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:80px;
+      align-items:center;
+    }
+
+    .about-image img{
+      width:100%;
+      border-radius:25px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .about-text h2{
+      font-family:'Cormorant Garamond', serif;
+      font-size:4rem;
+      color:#6e3a67;
+      margin-bottom:20px;
+    }
+
+    .about-text p{
+      line-height:2;
+      font-size:1rem;
+      color:#4b3a4a;
+      font-weight:300;
+    }
+
+    .gallery{
+      padding:100px 40px;
+      background:#e8d6ec;
+    }
+
+    .gallery-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .gallery-title h2{
+      font-family:'Cormorant Garamond', serif;
+      font-size:4rem;
+      color:#6e3a67;
+    }
+
+    .gallery-grid{
+      max-width:1200px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+      gap:25px;
+    }
+
+    .gallery-item{
+      overflow:hidden;
+      border-radius:25px;
+      position:relative;
+    }
+
+    .gallery-item img{
+      width:100%;
+      height:400px;
+      object-fit:cover;
+      transition:0.6s ease;
+    }
+
+    .gallery-item:hover img{
+      transform:scale(1.08);
+    }
+
+    footer{
+      text-align:center;
+      padding:60px 20px;
+      color:#6e3a67;
+      font-size:0.9rem;
+      letter-spacing:2px;
+    }
+
+    @media(max-width:1000px){
+
+      .content{
+        flex-direction:column;
+        justify-content:center;
+        gap:50px;
+        padding:60px 30px;
+      }
+
+      .center-content{
+        margin-top:0;
+      }
+
+      .left-menu,
+      .right-menu{
+        width:100%;
+        align-items:center;
+      }
+
+      h1{
+        font-size:4rem;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+
+    }
+
+    @media(max-width:600px){
+
+      .hero{
+        padding:15px;
+      }
+
+      .hero-container{
+        min-height:auto;
+      }
+
+      .menu-btn{
+        width:100%;
+      }
+
+      h1{
+        font-size:3rem;
+      }
+
+      .about-text h2,
+      .gallery-title h2{
+        font-size:3rem;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+
+    <div class="hero-container">
+
+      <div class="overlay"></div>
+
+      <div class="floating-shape shape1"></div>
+      <div class="floating-shape shape2"></div>
+
+      <div class="content">
+
+        <div class="left-menu">
+          <button class="menu-btn">Sobre Mim</button>
+          <button class="menu-btn">Vitrinismo</button>
+          <button class="menu-btn">Bordado</button>
+        </div>
+
+        <div class="center-content">
+          <h1>Carla Sofia Reis</h1>
+          <p class="subtitle">
+            Arte manual, expressão emocional<br>
+            e criação com alma.
+          </p>
+        </div>
+
+        <div class="right-menu">
+          <button class="menu-btn">Workshops</button>
+          <button class="menu-btn">Arte Terapia</button>
+          <button class="menu-btn">Crochê</button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="about">
+
+    <div class="about-image">
+      <img src="img/1000052467_f78750925380daa870f2fab835d98e5e-30_05_2024, 23_41_13.jpg" alt="Carla Sofia Reis">
+    </div>
+
+    <div class="about-text">
+      <h2>Sobre Mim</h2>
+
+      <p>
+        O meu trabalho nasce da delicadeza dos detalhes,
+        da emoção das cores e da ligação entre arte e expressão.
+        Cada criação é uma extensão da minha identidade artística,
+        misturando bordado, textura, flores, tecido e sensibilidade.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="gallery">
+
+    <div class="gallery-title">
+      <h2>Galeria</h2>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="galeria1.jpg" alt="Galeria">
+      </div>
+
+      <div class="gallery-item">
+        <img src="galeria2.jpg" alt="Galeria">
+      </div>
+
+      <div class="gallery-item">
+        <img src="galeria3.jpg" alt="Galeria">
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    Carla Sofia Reis © 2026
+  </footer>
+
+</body>
+</html>
